@@ -41,7 +41,11 @@
 ### Step 14: 
   Stop
 # Program:
+<img width="1048" height="820" alt="16" src="https://github.com/user-attachments/assets/6a2181e6-cb47-483c-8d8f-ba08e56ff0f3" />
+
 # Output:
+<img width="1048" height="820" alt="16" src="https://github.com/user-attachments/assets/43362818-b607-4489-a1b3-5f036bde6e10" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -89,7 +93,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 13: 
   Stop
 # Program:
+<img width="1110" height="870" alt="17" src="https://github.com/user-attachments/assets/8e49aec5-6f3e-4af2-a08a-3cd8cd578fe0" />
+
 # Output:
+<img width="1110" height="870" alt="17" src="https://github.com/user-attachments/assets/8e1336b6-1075-4d19-9076-ac34c274490e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -137,7 +145,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11: 
  Stop
 # Program:
+<img width="1412" height="837" alt="image" src="https://github.com/user-attachments/assets/248df35b-0f44-404e-b133-bcfca0acb863" />
+
 # Output:
+<img width="1412" height="837" alt="image" src="https://github.com/user-attachments/assets/3a27348c-5f65-46b1-b662-6a89013f3abe" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -185,7 +197,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7: 
   Stop
 # Program:
+<img width="1406" height="862" alt="19" src="https://github.com/user-attachments/assets/7ad9f756-ffed-4240-849c-3fb65ba5bd73" />
+
 # Output:
+<img width="1406" height="862" alt="19" src="https://github.com/user-attachments/assets/0687761f-18d2-4afa-83fb-1d95fad83841" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -220,7 +236,11 @@ To build a C program to convert a string as described above, using a user-define
 ### Step 6: 
  Stop
 # Program:
+<img width="1496" height="788" alt="20" src="https://github.com/user-attachments/assets/c7b1a119-2494-403d-b515-69baf35065e9" />
+
 # Output:
+<img width="1496" height="788" alt="20" src="https://github.com/user-attachments/assets/8e058ae7-8350-490a-9689-d0c69d8c4a8a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
